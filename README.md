@@ -147,6 +147,3 @@ The embedding layer uses **fastembed** (ONNX Runtime) instead of sentence-transf
 
 ---
 
-## 📄 License
-
-MIT — see `LICENSE` for details.
